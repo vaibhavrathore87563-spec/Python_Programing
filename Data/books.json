@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "THE SOUL RECOVERY",
+        "author": "ADARSH PAL",
+        "Status": "Available"
+    },
+    {
+        "id": 2,
+        "title": "python -u \"f:\\PYTHON - PROJECTS\\main.py\"",
+        "author": "python -u \"f:\\PYTHON - PROJECTS\\main.py\"",
+        "Status": "Available"
+    },
+    {
+        "id": 3,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "Status": "Available"
+    },
+    {
+        "id": 4,
+        "title": "RICH DAD POOR DAD",
+        "author": "ROBERT T.KIYOSAKI",
+        "Status": "Available"
+    },
+    {
+        "id": 5,
+        "title": "The prince of Tides",
+        "author": "PAT CONROY",
+        "Status": "Available"
+    }
+]
